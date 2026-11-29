@@ -32,7 +32,7 @@
         <SweepDistance>4</SweepDistance>
         <TipChord>2.5</TipChord>
         <Thickness>0.125</Thickness>
-        <LERadius>0.01</LERadius>
+        <LERadius>0.001</LERadius>
         <Location>5.125</Location>
         <AirfoilSection>Hexagonal</AirfoilSection>
         <FX1>1</FX1>
@@ -62,7 +62,7 @@
         <SweepDistance>7.794</SweepDistance>
         <TipChord>2.75</TipChord>
         <Thickness>0.18</Thickness>
-        <LERadius>0.01</LERadius>
+        <LERadius>0.001</LERadius>
         <Location>8.6</Location>
         <AirfoilSection>Hexagonal</AirfoilSection>
         <FX1>1</FX1>
