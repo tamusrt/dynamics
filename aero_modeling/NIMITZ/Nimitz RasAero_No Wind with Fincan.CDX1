@@ -5,7 +5,7 @@
       <PartType>NoseCone</PartType>
       <Length>17.375</Length>
       <Diameter>2.125</Diameter>
-      <Shape>Tangent Ogive</Shape>
+      <Shape>Von Karman Ogive</Shape>
       <BluntRadius>0</BluntRadius>
       <Location>0</Location>
       <Color>Black</Color>
