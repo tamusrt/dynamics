@@ -50,8 +50,8 @@
         <LERadius>0.001</LERadius>
         <Location>5.125</Location>
         <AirfoilSection>Hexagonal</AirfoilSection>
-        <FX1>1</FX1>
-        <FX3>1</FX3>
+        <FX1>0.75</FX1>
+        <FX3>0.75</FX3>
       </Fin>
     </FinCan>
     <Booster>
@@ -80,8 +80,8 @@
         <LERadius>0.001</LERadius>
         <Location>8.6</Location>
         <AirfoilSection>Hexagonal</AirfoilSection>
-        <FX1>1</FX1>
-        <FX3>1</FX3>
+        <FX1>0.75</FX1>
+        <FX3>0.75</FX3>
       </Fin>
     </Booster>
     <Surface>Rough Camouflage Paint</Surface>
